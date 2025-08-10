@@ -1,0 +1,7 @@
+password_min_length: 14
+firewall_enabled: true
+open_ports:
+  - 22
+  - 25
+hostname: unique_xa
+log_retention_days: 95

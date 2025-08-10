@@ -1,0 +1,5 @@
+password_min_length, 
+firewall_enabled,tru
+open_ports,[22,23,35]
+hostname, ubuntu
+log_retention_days, 10

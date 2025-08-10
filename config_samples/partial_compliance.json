@@ -1,0 +1,11 @@
+{
+  "password_min_length": 12,
+  "firewall_enabled": false,
+  "ssh_enabled": true,
+  "account_approval": true,
+  "password_expiry": 120,
+  "open_ports": [22, 80, 443, 23],
+  "log_retention_days": 30,
+  "hostname": "ubuntu"
+
+}
